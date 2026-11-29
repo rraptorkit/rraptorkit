@@ -44,7 +44,7 @@ i really REALLY like biology and paleontology. my favorite animals/family are fe
 
 
 
-my favorite character is yuta from jjk..... ....trustme (i also REALLY REALLY like yutamaki)
+my favorite character is yuta from jjk..... ....trustme (i also REALLY REALLY like yutamaki) - yuta is also my kin (in the feeling connected way not past life) 
 ☆
 
 </details>
