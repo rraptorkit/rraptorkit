@@ -15,7 +15,7 @@ vvvvvvvvvv
 int freely, im cool with it, heck, encourage it! - unless i have dniuf
 ^^^ i do not friend others that quick btw
 
-if i have iwcuf it mostly means i, if i can explain properly, don't reaaaally want to talk to others (unless friend)? if that makes sense? lol???? hahaha???,,,
+if i have iwcuf it mostly means i, if i can explain properly, don't reaaaally want to talk to others (unless friend)? if that makes sense? lol???? hahaha???,,, and usually it's also because im not doing pretty well on some days if i have iwcuf
 
 i mightt come out rude, shy or nervous so uhhhhhhhh yah,,, i also sometimes can be dry or maybe my demeanour changes and it's probably because i am overwhelmed or so, sorry about tha T_T
 
