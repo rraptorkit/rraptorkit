@@ -11,6 +11,7 @@ vvvvvvvvvv
 21+ and -13 iwc 
 
 yuta kin - doubles int idm lmao
+
 but dni people who slander yuta - and i mean the ones who call him a pedo or a bum. it upsets me since hes my biiiig comfort character. i know its slander and it means not true, but it isnt funny at all to desensitise the meaning of an actual pedo. i do not mind if you dislike him, obviously we all have prefrences lol.. 
 
 also, dni powerscalers who are toxic about yuta always winning and never losing, its irritaing. i do not care about their wins and losses, i care about their character. 
