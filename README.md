@@ -10,7 +10,7 @@ ________________________________
 <summary>𝒊𝒏𝒇𝒐 𝒐𝒇 𝒊𝒏𝒕 𝒏 𝒔𝒕𝒖𝒇𝒇</summary>
 21+ and -13 iwc 
 
-yuta comf + kin - doubles int idm lmao idk 
+yuta comf + kin - doubles int idm lmao idk -- im not kin as in with the past life, i kin because feel connected and relate with yuta alot !! 
 
 but dni people who slander yuta - and i mean the ones who call him a pedo or a bum. it upsets me since hes my biiiig comfort character. i know its slander and it means not true, but it isnt funny at all to desensitise the meaning of an actual pedo. i do not mind if you dislike him, obviously we all have prefrences lol.. 
 
