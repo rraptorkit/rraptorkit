@@ -27,7 +27,7 @@ if i have iwcuf/cf it mostly means i, if i can explain properly, don't reaaaally
 uhhhh idk im an infp??? haha???????? smieles
 _______________
 
-i mightt come out rude, shy or nervous so uhhhhhhhh yah,,, i also sometimes can be dry or maybe my demeanour changes and it's probably because i am overwhelmed or so, sorry about tha T_T
+i mightt come out rude, shy or nervous so uhhhhhhhh yah,,, i also sometimes can be dry or maybe my demeanour changes and it's probably because i am overwhelmed/upset or so, sorry about tha T_T
 
 i allow inspo also ! ! close friends allowed heavy inspo x) (heck even copy my pony entirely)
 
