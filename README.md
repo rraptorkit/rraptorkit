@@ -43,7 +43,7 @@ other stuff i enjoy are mlp, wof, minecraft, jp/w, httyd, fnaf, aot, kpdh, ddlc,
 
 if you see me cosplaying as something i didnt list here it's probably because im not really apart of the fandom
 
-im a multishipper so idm most ships, but i prefer yutamaki when it comes to yuta and maki ships 
+im a multishipper so idm most ships, but i prefer yutamaki when it comes to yuta and maki ships
 
 ____________________________________
 
