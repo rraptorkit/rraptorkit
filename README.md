@@ -1,7 +1,7 @@
 # meow
 
 
-wqertyujdnbrsgvare tw5gtrsdfg123456789765 ergthyduytm,,,,,,,,,,,,,,,,,,,,,.,jh gfwrsdbgfnhteyrhterwqe w4rtq3rgeshrgndfsraeradcyutavgdefwhbueiokgpkmds hyu
+*others when we walk in; oh no it's iluvgideon and raptorkit!!! us: *dabs on dem haterz😂😂😂🤤**
 
 ________________________________
 
@@ -22,7 +22,7 @@ _______
 other than that, int freely, im cool with it, heck, encourage it! - unless i have dniuf
 ^^^ i do not friend others that quick btw
 
-if i have iwcuf/cf it mostly means i, if i can explain properly, don't reaaaally want to talk to others (unless friend)? if that makes sense? lol???? hahaha???,,, and usually it's also because im not doing pretty well on some days if i have iwcuf/cf
+**if i have iwcuf/cf it mostly means i, if i can explain properly, don't reaaaally want to talk to others (unless friend)? if that makes sense? lol???? hahaha???,,, and usually it's also because im not doing pretty well on some days if i have iwcuf/cf so i may unintentionally offend the person interacting**
 
 uhhhh idk im an infp??? haha???????? smieles
 _______________
