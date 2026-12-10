@@ -10,10 +10,13 @@ ________________________________
 <summary>𝒊𝒏𝒇𝒐 𝒐𝒇 𝒊𝒏𝒕 𝒏 𝒔𝒕𝒖𝒇𝒇</summary>
 21+ and -13 iwc 
 
-yuta comf + kin - doubles int idm lmao idk -- i do not kin yuta (or others idk) characters due to any past life things, i kin because feel connected and relate with yuta alot !!
-megumi is also my comf, too, but i find more comfort in yuta ^_^
+
+- yuta comf + kin - doubles int idm lmao idk -- i do not kin yuta (or others idk) characters due to any past life things, i kin because feel connected and relate with yuta alot !!
+
+   -  megumi is also my comf, too, but i find more comfort in yuta ^_^
 
 but dni people who slander yuta - and i mean the ones who call him a pedo or a bum. it upsets me since hes my biiiig comfort character. i know its slander and it means not true, but it isnt funny at all to desensitise the meaning of an actual pedo. i do not mind if you dislike him, obviously we all have prefrences lol.. 
+
 
 also, dni powerscalers who are toxic and angry about yuta always winning and never losing, its irritaing. i do not care about their wins and losses, i care about their character. 
 
