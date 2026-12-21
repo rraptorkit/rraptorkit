@@ -44,9 +44,9 @@ i allow inspo also ! ! close friends allowed heavy inspo x) (heck even copy my p
 I LOVE LOVE LOVE JJK, OVERWATCH AND WARRIOR CATS
 
 
-other stuff i enjoy are mlp, wof, minecraft, jp/w, httyd, fnaf, aot, kpdh, ddlc, alnst/zomst, rw, invincible, final fantasy, lotm, death note, black clover, jjba, aj, undertale/deltarune, the apocathery diaries, total drama, ohshc. this will expand btw im in AAALOOOT of fandoms
+other stuff i enjoy are mlp, wof, minecraft, jp/w, httyd, fnaf, aot, kpdh, alnst/zomst, rw, invincible, lotm, death note, jjba, aj, undertale/deltarune, the apocathery diaries, total drama, ohshc, cod, vampire survivors. this will expand btw im in AAALOOOT of fandoms
 
-if you see me cosplaying as something i didnt list here it's probably because im not really apart of the fandom
+if you see me cosplaying as something i didnt list here it's probably because im not really apart of the fandom or just not interacting alot with the random in general 
 
 im a multishipper so idm most ships, but i prefer yutamaki when it comes to yuta and maki ships
 
