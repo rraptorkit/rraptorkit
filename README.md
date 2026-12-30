@@ -14,7 +14,7 @@ ________________________________
 
 - yuta comf + kin - doubles int idm lmao idk -- i do not kin yuta (or others idk) characters due to any past life things, i kin because feel connected and relate with yuta alot !!
 
-   -  megumi is also my comf, too, but i find more comfort in yuta ^_^
+   -  megumi, luka & ivan is also my comf, too, but i find more comfort in yuta ^_^ he is so me like fr,,,,,,
 
 but dni people who slander yuta (in a hateful way) - and i mean the ones who call him a pedo or a bum. it upsets me since hes my biiiig comfort character. i know its slander and it means not true, but it isnt funny at all to desensitise the meaning of an actual pedo. i do not mind if you dislike him, obviously we all have prefrences lol.. 
 
@@ -32,7 +32,7 @@ _______________
 
 i mightt come out rude, shy or nervous so uhhhhhhhh yah,,, i also sometimes can be dry or maybe my demeanour changes and it's probably because i am overwhelmed/upset or so, sorry about tha T_T
 
-i allow inspo also ! ! close friends allowed heavy inspo x) (heck even copy my pony entirely)
+i allow inspo also ! ! close friends allowed heavy inspo x) (heck even copy my pony entirely idk)
 
 </details>
 
