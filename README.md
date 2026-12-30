@@ -16,10 +16,8 @@ ________________________________
 
    -  megumi is also my comf, too, but i find more comfort in yuta ^_^
 
-but dni people who slander yuta - and i mean the ones who call him a pedo or a bum. it upsets me since hes my biiiig comfort character. i know its slander and it means not true, but it isnt funny at all to desensitise the meaning of an actual pedo. i do not mind if you dislike him, obviously we all have prefrences lol.. 
+but dni people who slander yuta (in a hateful way) - and i mean the ones who call him a pedo or a bum. it upsets me since hes my biiiig comfort character. i know its slander and it means not true, but it isnt funny at all to desensitise the meaning of an actual pedo. i do not mind if you dislike him, obviously we all have prefrences lol.. 
 
-
-also, dni powerscalers who are toxic and angry about yuta always winning and never losing, its irritaing. i do not care about their wins and losses, i care about their character. 
 
 
 _______ 
@@ -46,9 +44,9 @@ I LOVE LOVE LOVE JJK, OVERWATCH AND WARRIOR CATS
 
 other stuff i enjoy are mlp, wof, minecraft, jp/w, httyd, fnaf, aot, kpdh, alnst/zomst, rw, invincible, lotm, death note, jjba, aj, undertale/deltarune, the apocathery diaries, total drama, ohshc, cod, vampire survivors. this will expand btw im in AAALOOOT of fandoms
 
-if you see me cosplaying as something i didnt list here it's probably because im not really apart of the fandom or just not interacting alot with the random in general 
+if you see me cosplaying as something i didnt list here it's probably because im not really apart of the fandom or just not interacting alot with the fandom in general/
 
-im a multishipper so idm most ships, but i prefer yutamaki when it comes to yuta and maki ships
+im a multishipper so idm most ships, but i prefer yutamaki when it comes to yuta and maki ships (mighttt make a ship list)
 
 choso yumeshipprr ahhahaha
 
@@ -56,7 +54,8 @@ ____________________________________
 
 music i like is metal/nu-metal, rap/hip-hop, romantic goth, experimental, grunge and rock
 
-specific bands/artists i listen to is joost klein, my chemical romance, deftones, korn, gezebelle gaburgably, system of a down, limp bizkit, panchiko, stomach book, metallica, korn, linkin park, nirvana, gorillaz, mitski n alot more that aren't listed here
+specific bands/artists i listen to is ***joost klein***, my chemical romance, deftones, **korn**, gezebelle gaburgably, **system of a down**, **limp bizkit**, *panchiko*, stomach book, metallica, linkin park, nirvana, *gorillaz*, *mitski* n alot more that aren't listed here
+(**bold** = favorites, *italic* = comfort)
 
 __________________________________________
 
@@ -65,7 +64,7 @@ i really REALLY like biology and paleontology. my favorite animals/family are fe
 
 __________________________________________
 
-my favorite character is yuta from jjk..... ....trustme
+my favorite character is yuta from jjk..... ....trustme 
 ☆
 
 </details>
