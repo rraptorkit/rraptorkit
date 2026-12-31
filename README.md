@@ -23,7 +23,7 @@ but dni people who slander yuta (in a hateful way) - and i mean the ones who cal
 _______ 
 
 other than that, int freely, im cool with it, heck, encourage it! - unless i have dniuf
-^^^ i do not friend others that quick btw
+
 
 **if i have iwcuf/cf it mostly means i, if i can explain properly, don't reaaaally want to talk to others (unless friend)? if that makes sense? lol???? hahaha???,,, and usually it's also because im not doing pretty well on some days if i have iwcuf/cf so i may unintentionally offend the person interacting**
 
