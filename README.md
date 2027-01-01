@@ -8,9 +8,7 @@ ________________________________
 
 <details>
 
-<summary>𝒊𝒏𝒇𝒐 𝒐𝒇 𝒊𝒏𝒕 𝒏 𝒔𝒕𝒖𝒇𝒇</summary>
-21+ and -13 iwc 
-
+<summary>𝒊𝒏𝒇𝒐 𝒐𝒇 𝒊𝒏𝒕 𝒏 𝒔𝒕𝒖𝒇𝒇</summary> 
 
 - yuta comf + kin - doubles int idm lmao idk -- i do not kin yuta (or others idk) characters due to any past life things, i kin because feel connected and relate with yuta alot !!
 
