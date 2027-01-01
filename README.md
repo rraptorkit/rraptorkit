@@ -10,11 +10,11 @@ ________________________________
 
 <summary>𝒊𝒏𝒇𝒐 𝒐𝒇 𝒊𝒏𝒕 𝒏 𝒔𝒕𝒖𝒇𝒇</summary> 
 
-- yuta comf + kin - doubles int idm lmao idk -- i do not kin yuta (or others idk) characters due to any past life things, i kin because feel connected and relate with yuta alot !!
+- yuta hcomf + kin - doubles int idm lmao idk -- i do not kin yuta due to any past life things, i kin because feel connected and relate with yuta alot !!
 
    -  megumi, luka & ivan is also my comf, too, but i find more comfort in yuta ^_^ he is so me like fr,,,,,,
 
-but dni people who slander yuta (in a hateful way) - and i mean the ones who call him a pedo or a bum. it upsets me since hes my biiiig comfort character. i know its slander and it means not true, but it isnt funny at all to desensitise the meaning of an actual pedo. i do not mind if you dislike him, obviously we all have prefrences lol.. 
+but dni people who slander yuta (in a hateful way idm jokes) - and i mean the ones who call him a pedo. it upsets me since hes my biiiig comfort character. i know its slander and it means not true, but it isnt funny at all to desensitise the meaning of an actual pedo. i do not mind if you dislike him, obviously we all have prefrences lol.. 
 
 
 
